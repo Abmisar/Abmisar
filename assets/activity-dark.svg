@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="740" viewBox="0 0 1120 740" role="img" aria-labelledby="title description">
 <title id="title">Abmisar — GitHub contribution activity</title>
-<desc id="description">1,788 contributions from 2025-12-01 to 2026-11-30. Current streak: 5 days; best streak in this period: 19 days. Activity includes contributions visible on the public profile.</desc>
+<desc id="description">1,788 contributions from 2025-12-02 to 2026-12-01. Current streak: 5 days; best streak in this period: 19 days. Activity includes contributions visible on the public profile.</desc>
 <rect x="1" y="1" width="1118" height="738" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <text x="40" y="54" fill="#58a6ff" font-size="30" font-weight="600" text-anchor="start">Contributions calendar</text>
-<text x="40" y="87" fill="#8b949e" font-size="17" font-weight="400" text-anchor="start">2025-12-01 — 2026-11-30</text>
+<text x="40" y="87" fill="#8b949e" font-size="17" font-weight="400" text-anchor="start">2025-12-02 — 2026-12-01</text>
 <text x="40" y="121" fill="#c9d1d9" font-size="21" font-weight="400" text-anchor="start">1,788 contributions</text>
 <text x="658" y="133" fill="#58a6ff" font-size="24" font-weight="500" text-anchor="start">Contribution streaks</text>
 <text x="658" y="174" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Current streak</text>
@@ -16,9 +16,6 @@
 <text x="1065" y="318" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">96</text>
 <text x="658" y="358" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Daily average</text>
 <text x="1065" y="358" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">4.90</text>
-<g><title>2025-12-01: 0 contributions</title>
-<polygon points="138.20,189.40 146.20,193.40 138.20,197.40 130.20,193.40" fill="#21262d"/>
-</g>
 <g><title>2025-12-07: 0 contributions</title>
 <polygon points="171.80,189.40 179.80,193.40 171.80,197.40 163.80,193.40" fill="#21262d"/>
 </g>
@@ -1420,6 +1417,9 @@
 </g>
 <g><title>2026-11-25: 0 contributions</title>
 <polygon points="961.40,634.60 969.40,638.60 961.40,642.60 953.40,638.60" fill="#21262d"/>
+</g>
+<g><title>2026-12-01: 0 contributions</title>
+<polygon points="995.00,634.60 1003.00,638.60 995.00,642.60 987.00,638.60" fill="#21262d"/>
 </g>
 <g><title>2026-11-14: 14 contributions</title>
 <polygon points="869.40,622.83 877.40,626.83 877.40,651.00 869.40,647.00" fill="#092d1b"/>
