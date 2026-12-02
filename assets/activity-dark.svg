@@ -1,26 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="740" viewBox="0 0 1120 740" role="img" aria-labelledby="title description">
 <title id="title">Abmisar — GitHub contribution activity</title>
-<desc id="description">1,788 contributions from 2025-12-02 to 2026-12-01. Current streak: 5 days; best streak in this period: 19 days. Activity includes contributions visible on the public profile.</desc>
+<desc id="description">1,794 contributions from 2025-12-03 to 2026-12-02. Current streak: 7 days; best streak in this period: 19 days. Activity includes contributions visible on the public profile.</desc>
 <rect x="1" y="1" width="1118" height="738" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <text x="40" y="54" fill="#58a6ff" font-size="30" font-weight="600" text-anchor="start">Contributions calendar</text>
-<text x="40" y="87" fill="#8b949e" font-size="17" font-weight="400" text-anchor="start">2025-12-02 — 2026-12-01</text>
-<text x="40" y="121" fill="#c9d1d9" font-size="21" font-weight="400" text-anchor="start">1,788 contributions</text>
+<text x="40" y="87" fill="#8b949e" font-size="17" font-weight="400" text-anchor="start">2025-12-03 — 2026-12-02</text>
+<text x="40" y="121" fill="#c9d1d9" font-size="21" font-weight="400" text-anchor="start">1,794 contributions</text>
 <text x="658" y="133" fill="#58a6ff" font-size="24" font-weight="500" text-anchor="start">Contribution streaks</text>
 <text x="658" y="174" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Current streak</text>
-<text x="1065" y="174" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">5 days</text>
+<text x="1065" y="174" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">7 days</text>
 <text x="658" y="214" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Best in this period</text>
 <text x="1065" y="214" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">19 days</text>
 <text x="658" y="277" fill="#58a6ff" font-size="24" font-weight="500" text-anchor="start">Contributions per day</text>
 <text x="658" y="318" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Highest in a day</text>
 <text x="1065" y="318" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">96</text>
 <text x="658" y="358" fill="#8b949e" font-size="21" font-weight="400" text-anchor="start">Daily average</text>
-<text x="1065" y="358" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">4.90</text>
+<text x="1065" y="358" fill="#c9d1d9" font-size="24" font-weight="400" text-anchor="end">4.92</text>
 <g><title>2025-12-07: 0 contributions</title>
 <polygon points="171.80,189.40 179.80,193.40 171.80,197.40 163.80,193.40" fill="#21262d"/>
-</g>
-<g><title>2025-12-02: 0 contributions</title>
-<polygon points="121.40,197.80 129.40,201.80 121.40,205.80 113.40,201.80" fill="#21262d"/>
 </g>
 <g><title>2025-12-08: 0 contributions</title>
 <polygon points="155.00,197.80 163.00,201.80 155.00,205.80 147.00,201.80" fill="#21262d"/>
@@ -1418,8 +1415,10 @@
 <g><title>2026-11-25: 0 contributions</title>
 <polygon points="961.40,634.60 969.40,638.60 961.40,642.60 953.40,638.60" fill="#21262d"/>
 </g>
-<g><title>2026-12-01: 0 contributions</title>
-<polygon points="995.00,634.60 1003.00,638.60 995.00,642.60 987.00,638.60" fill="#21262d"/>
+<g><title>2026-12-01: 4 contributions</title>
+<polygon points="987.00,625.11 995.00,629.11 995.00,642.60 987.00,638.60" fill="#092d1b"/>
+<polygon points="995.00,629.11 1003.00,625.11 1003.00,638.60 995.00,642.60" fill="#0b3822"/>
+<polygon points="995.00,621.11 1003.00,625.11 995.00,629.11 987.00,625.11" fill="#0e4429"/>
 </g>
 <g><title>2026-11-14: 14 contributions</title>
 <polygon points="869.40,622.83 877.40,626.83 877.40,651.00 869.40,647.00" fill="#092d1b"/>
@@ -1435,6 +1434,11 @@
 <polygon points="936.60,627.62 944.60,631.62 944.60,651.00 936.60,647.00" fill="#092d1b"/>
 <polygon points="944.60,631.62 952.60,627.62 952.60,647.00 944.60,651.00" fill="#0b3822"/>
 <polygon points="944.60,623.62 952.60,627.62 944.60,631.62 936.60,627.62" fill="#0e4429"/>
+</g>
+<g><title>2026-12-02: 2 contributions</title>
+<polygon points="970.20,636.59 978.20,640.59 978.20,651.00 970.20,647.00" fill="#092d1b"/>
+<polygon points="978.20,640.59 986.20,636.59 986.20,647.00 978.20,651.00" fill="#0b3822"/>
+<polygon points="978.20,632.59 986.20,636.59 978.20,640.59 970.20,636.59" fill="#0e4429"/>
 </g>
 <g><title>2026-11-21: 11 contributions</title>
 <polygon points="886.20,634.01 894.20,638.01 894.20,659.40 886.20,655.40" fill="#092d1b"/>
